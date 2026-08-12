@@ -1,0 +1,95 @@
+*{
+    padding: 0px;
+    margin: 0px;
+font-family: "Roboto", sans-serif;
+}
+.main_box{
+    background: url(photo.jpg);
+    background-size: cover; 
+height: 100vh;
+color: white;
+
+
+
+}
+ .sidebar_menu{
+    box-shadow: 10px;
+    background-color: rgba(0, 0, 0, 0.505);
+    height: 100vh;
+    width: 20%;
+    position: fixed;
+    left: -400px   ;
+
+}
+
+.logo a {
+    color: white;
+    box-shadow: 3px 2px 3px 2px;
+}
+.menu a{
+    color: white;
+}
+
+.logo a{
+    text-decoration: none;
+    font-size: 40px;
+    
+}
+.menu ul li {
+    margin: 30px 5px;
+    list-style: none;
+    text-decoration: none;
+    font-size: larger;
+   
+}
+.menu ul li a  {
+    margin-left: 10px;
+}
+.btn_one{ padding-top: 30px;
+    font-size: 55px;
+    display: inline-block;
+    line-height: 20px;
+}
+.btn_two { position:absolute ;
+    font-size: 25px;
+    left: 275px;
+ bottom: 678px;     
+}
+#check:checked ~ .sidebar_menu{
+    position: absolute;
+    left: 0;
+    transition: linear 500ms;
+}
+
+.btn_one:hover 
+{
+    font-size: 80px;
+    transition: linear 100ms;
+}
+
+.btn_two i:hover{
+    font-size: 35px;
+}
+.menu ul li:hover{
+ box-shadow:   1px 1px 3px 4px  rgb(251, 248, 248);
+ font-style: italic;}
+
+
+.social_media ul a{
+    color: rgba(230, 230, 230, 0.547);
+    margin: 10px;
+    margin-left: 20px;
+    position: relative  ;
+}
+.social_media ul a:hover{
+        color: rgba(230, 230, 230, 0.833);
+        font-size: x-large;
+
+}
+#check:checked ~ .btn_one{
+    display: none;
+}
+h1{ position: absolute;
+    
+    left: 600px;
+}
