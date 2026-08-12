@@ -24,7 +24,7 @@ An interactive sidebar navigation menu built using HTML and CSS, featuring a sli
 
 ## Project Preview
 
-![Interactive Sidebar Menu](photo.jpg)
+![Interactive Sidebar Menu](project-preview.png)
 
 ## What I Learned
 
