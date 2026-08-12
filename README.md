@@ -9,6 +9,9 @@ An interactive sidebar navigation menu built using HTML and CSS, featuring a sli
 - Hover effects
 - Smooth CSS transitions
 - Clean and simple user interface
+  
+## 🌐 Live Demo
+https://dheeranjai01-codes.github.io/interactive-sidebar-menu/
 
 ## Technologies Used
 
@@ -24,7 +27,7 @@ An interactive sidebar navigation menu built using HTML and CSS, featuring a sli
 
 ## Project Preview
 
-![Interactive Sidebar Menu](project-preview.png)
+![Interactive Sidebar Menu](project-preview.png.png)
 
 ## What I Learned
 
